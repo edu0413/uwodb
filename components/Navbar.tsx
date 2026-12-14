@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { GamePromoNav } from "@/components/GamePromo";
 import { Calendar, Clock, Moon, Sun } from "lucide-react";
 
 /** Utility to get PDT time parts safely on the client */
@@ -175,6 +176,11 @@ export default function Navbar() {
             />
           </div>
         </Link>
+
+        {/* Our game (every page; a link, never a pop-up) */}
+        <div className="ml-auto mr-3 md:mr-5 flex items-center">
+          <GamePromoNav />
+        </div>
 
         {/* Info pills (desktop) */}
         <div className="hidden md:flex items-end gap-4">

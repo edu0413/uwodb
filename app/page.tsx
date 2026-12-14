@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { GamePromoCard } from "@/components/GamePromo";
 import { motion } from "framer-motion";
 import {
   Ship as ShipIcon,
@@ -489,6 +490,7 @@ export default function Home() {
                     descr="Threshold effects & fares"
                     Icon={TrainFront}
                   />
+                  <GamePromoCard />
                 </div>
               </div>
             </div>
