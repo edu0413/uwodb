@@ -2,7 +2,6 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -76,17 +75,12 @@ export default function Footer() {
 
               {/* Legal links */}
               <div className="mt-2 flex flex-wrap justify-center items-center gap-2 text-gray-500">
-                <Link href="/terms" className="hover:underline px-1">Terms</Link>
+                {/* The policies live on indiesatwar.com (this site has no pages of its own for them) */}
+                <a href="https://indiesatwar.com/terms" className="hover:underline px-1">Terms</a>
                 <span className="hidden sm:inline">|</span>
-                <Link href="/privacy" className="hover:underline px-1">Privacy</Link>
+                <a href="https://indiesatwar.com/privacy" className="hover:underline px-1">Privacy</a>
                 <span className="hidden sm:inline">|</span>
-                <Link href="/eula" className="hover:underline px-1">EULA</Link>
-                <span className="hidden sm:inline">|</span>
-                <Link href="/cookiepolicy" className="hover:underline px-1">Cookies</Link>
-                <span className="hidden sm:inline">|</span>
-                <Link href="/refundpolicy" className="hover:underline px-1">Refunds & Returns</Link>
-                <span className="hidden sm:inline">|</span>
-                <Link href="/shipping" className="hover:underline px-1">Shipping</Link>
+                <a href="https://indiesatwar.com/cookiepolicy" className="hover:underline px-1">Cookies</a>
               </div>
             </div>
 
