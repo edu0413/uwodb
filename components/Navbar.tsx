@@ -162,7 +162,7 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 py-3 sm:py-4 flex items-center justify-between">
         {/* Logo → uwodb.indiesatwar.com */}
         <Link
-          href="https://uwodb.indiesatwar.com"
+          href="https://www.uwodb.indiesatwar.com"
           className="flex items-center space-x-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white rounded"
           aria-label="Go to UWO Database home"
         >

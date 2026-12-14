@@ -4,8 +4,15 @@ import Navbar from "@/components/Navbar"; // ✅ add this line
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "UWO Database - Indies at War",
-  description: "Unofficial Uncharted Waters Online Database & Guides Hub",
+  metadataBase: new URL("https://www.uwodb.indiesatwar.com"),
+  title: { default: "UWO Database - Indies at War", template: "%s · UWO Database" },
+  description: "Unofficial Uncharted Waters Online database and guides: ships, skills, ship skills, equipment and railways.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    siteName: "UWO Database - Indies at War",
+    type: "website",
+    images: [{ url: "/images/indiesatwar-beta.jpg", width: 640, height: 360 }],
+  },
 };
 
 export default function RootLayout({
