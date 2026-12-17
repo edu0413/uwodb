@@ -6,7 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ChevronRight } from "lucide-react";
 
-const GAME_URL = "https://indiesatwar.com/";
+const GAME_URL = "https://www.indiesatwar.com/";          // the www address is the site's own (the bare one redirects)
 const link = (where: string) =>
   `${GAME_URL}?utm_source=uwodb&utm_medium=referral&utm_campaign=game_promo&utm_content=${where}`;
 const THUMB = "/images/indiesatwar-beta.jpg";
@@ -32,8 +32,8 @@ export function GamePromoCard() {
           <ChevronRight className="h-4 w-4 text-slate-500 group-hover:text-amber-400 transition" />
         </div>
         <p className="mt-1 text-xs text-slate-400">
-          Our own age-of-sail game, free in your browser: found a colony in the 17th-century West Indies, trade, and sail
-          for your nation.
+          Our own age-of-sail game, free in your browser: found a colony in the 18th-century West Indies, trade, and sail
+          for your nation. No account needed to try it.
         </p>
       </div>
     </Link>
